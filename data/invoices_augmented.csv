@@ -1,0 +1,367 @@
+text,category
+Blue Dart courier charges for warehouse delivery,Logistics
+DHL shipment charges for customer delivery,Logistics
+FedEx freight invoice for stock transfer,Logistics
+Local transport bill for goods movement,Logistics
+Courier pickup and delivery charges,Logistics
+Truck rental for warehouse dispatch,Logistics
+Shipping fee for ecommerce orders,Logistics
+Parcel delivery service invoice,Logistics
+Warehouse loading unloading and freight charges,Logistics
+Road cargo transport invoice for inventory transfer,Logistics
+Express courier bill for document shipment,Logistics
+Third party logistics handling fee,Logistics
+Office Depot purchase of printer paper,Office Supplies
+Staples bill for pens notebooks and folders,Office Supplies
+Printer cartridge and stationery invoice,Office Supplies
+Desk organizer and file cabinet supplies,Office Supplies
+Monthly office paper and toner purchase,Office Supplies
+Whiteboard markers and sticky notes,Office Supplies
+Company stationery purchase bill,Office Supplies
+Office chair mats and folders invoice,Office Supplies
+Notebooks staplers binders and envelopes,Office Supplies
+Photocopy paper and office stationery bill,Office Supplies
+Ink toner pens and desk supplies,Office Supplies
+Office pantry labels files and markers,Office Supplies
+AWS monthly cloud hosting bill,Cloud/Software
+Azure virtual machine and storage invoice,Cloud/Software
+Google Workspace subscription renewal,Cloud/Software
+Slack annual software license,Cloud/Software
+GitHub enterprise seats invoice,Cloud/Software
+Zoom monthly video conferencing subscription,Cloud/Software
+Cloudflare CDN and security billing,Cloud/Software
+SaaS CRM platform subscription,Cloud/Software
+Microsoft 365 software subscription invoice,Cloud/Software
+Dropbox cloud storage monthly plan,Cloud/Software
+Jira project management software license,Cloud/Software
+Server hosting and database backup bill,Cloud/Software
+Electricity bill for corporate office,Utilities
+Water supply charges for office premises,Utilities
+Internet broadband monthly utility bill,Utilities
+Gas connection charges for cafeteria,Utilities
+Office telephone and landline bill,Utilities
+Power backup diesel generator utility expense,Utilities
+Monthly mobile phone connection bill,Utilities
+Commercial building maintenance utility charges,Utilities
+Sewage and municipal service charges,Utilities
+Office power consumption invoice,Utilities
+Employee flight ticket to Mumbai,Travel
+Hotel stay for sales conference,Travel
+Taxi fare for client meeting,Travel
+Train tickets for regional business trip,Travel
+Meal reimbursement during business travel,Travel
+Airport parking and cab charges,Travel
+Business visa processing and travel insurance,Travel
+Car rental for outstation client visit,Travel
+Airline baggage charges for work trip,Travel
+Accommodation booking for employee travel,Travel
+Raw material purchase for production,Inventory
+Bulk stock replenishment invoice,Inventory
+Warehouse inventory procurement bill,Inventory
+Packaging material bought for stock,Inventory
+Purchased goods for resale inventory,Inventory
+Supplier invoice for finished goods,Inventory
+Components purchased for manufacturing stock,Inventory
+Inventory restocking from wholesale supplier,Inventory
+Product SKUs purchased for warehouse stock,Inventory
+Raw ingredients and materials procurement,Inventory
+Freight forwarding charges for export goods under annual contract,Logistics
+Express delivery charges for client order for operational expenses,Logistics
+Transport receipt for interstate delivery for operational expenses,Logistics
+Shipment handling charges for bulk products processed in monthly billing cycle,Logistics
+Air cargo invoice for regional shipment for branch office,Logistics
+Transport receipt for interstate delivery for Q1 operations,Logistics
+Warehouse transportation bill for inventory movement with GST included,Logistics
+Courier service payment for parcel dispatch for Q4 operations,Logistics
+Delivery partner invoice for ecommerce shipment for operational expenses,Logistics
+Warehouse transportation bill for inventory movement under annual contract,Logistics
+Express delivery charges for client order against purchase order,Logistics
+Warehouse transportation bill for inventory movement for urgent requirement,Logistics
+Shipment handling charges for bulk products under annual contract,Logistics
+Freight forwarding charges for export goods for Q4 operations,Logistics
+International shipping bill for customer package against purchase order,Logistics
+Freight forwarding charges for export goods for corporate account,Logistics
+Air cargo invoice for regional shipment with GST included,Logistics
+International shipping bill for customer package for operational expenses,Logistics
+Delivery partner invoice for ecommerce shipment with GST included,Logistics
+Express delivery charges for client order for corporate account,Logistics
+Approved international shipping bill for customer package,Logistics
+Courier service payment for parcel dispatch with GST included,Logistics
+Transport receipt for interstate delivery for urgent requirement,Logistics
+Express delivery charges for client order under annual contract,Logistics
+Truck rental charges for warehouse transfer with GST included,Logistics
+Air cargo invoice for regional shipment processed in monthly billing cycle,Logistics
+Shipment handling charges for bulk products for urgent requirement,Logistics
+International shipping bill for customer package processed in monthly billing cycle,Logistics
+International shipping bill for customer package for Q3 operations,Logistics
+Express delivery charges for client order processed in monthly billing cycle,Logistics
+Truck rental charges for warehouse transfer for branch office,Logistics
+Shipment handling charges for bulk products for corporate account,Logistics
+Air cargo invoice for regional shipment for Q4 operations,Logistics
+Warehouse transportation bill for inventory movement for Q2 operations,Logistics
+International shipping bill for customer package for branch office,Logistics
+Delivery partner invoice for ecommerce shipment for corporate account,Logistics
+Freight forwarding charges for export goods for Q3 operations,Logistics
+Approved air cargo invoice for regional shipment,Logistics
+Air cargo invoice for regional shipment for corporate account,Logistics
+Transport receipt for interstate delivery with GST included,Logistics
+Delivery partner invoice for ecommerce shipment for branch office,Logistics
+Truck rental charges for warehouse transfer against purchase order,Logistics
+Air cargo invoice for regional shipment against purchase order,Logistics
+Courier service payment for parcel dispatch for Q1 operations,Logistics
+Approved shipment handling charges for bulk products,Logistics
+Freight forwarding charges for export goods for operational expenses,Logistics
+Air cargo invoice for regional shipment under annual contract,Logistics
+Delivery partner invoice for ecommerce shipment processed in monthly billing cycle,Logistics
+Transport receipt for interstate delivery against purchase order,Logistics
+Express delivery charges for client order for branch office,Logistics
+Conference room supplies expense bill for Q3 operations,Office Supplies
+Corporate office equipment purchase for urgent requirement,Office Supplies
+Desk chair and office table payment for branch office,Office Supplies
+Office stationery bill for monthly supplies against purchase order,Office Supplies
+Office pantry supplies purchase receipt under annual contract,Office Supplies
+Whiteboard markers and notebooks invoice for operational expenses,Office Supplies
+Approved conference room supplies expense bill,Office Supplies
+Desk chair and office table payment for Q1 operations,Office Supplies
+Desk chair and office table payment under annual contract,Office Supplies
+Whiteboard markers and notebooks invoice for urgent requirement,Office Supplies
+Printer paper purchase for office operations for operational expenses,Office Supplies
+Office stationery bill for monthly supplies for corporate account,Office Supplies
+Bulk stationery procurement invoice processed in monthly billing cycle,Office Supplies
+Printer paper purchase for office operations against purchase order,Office Supplies
+Bulk stationery procurement invoice for branch office,Office Supplies
+Bulk stationery procurement invoice for operational expenses,Office Supplies
+Conference room supplies expense bill for urgent requirement,Office Supplies
+Laptop accessories purchase for employees for corporate account,Office Supplies
+Whiteboard markers and notebooks invoice for Q3 operations,Office Supplies
+Office stationery bill for monthly supplies with GST included,Office Supplies
+Whiteboard markers and notebooks invoice for corporate account,Office Supplies
+Printer paper purchase for office operations processed in monthly billing cycle,Office Supplies
+Office stationery bill for monthly supplies processed in monthly billing cycle,Office Supplies
+Ink cartridge replacement invoice processed in monthly billing cycle,Office Supplies
+Approved desk chair and office table payment,Office Supplies
+Desk chair and office table payment for Q2 operations,Office Supplies
+Whiteboard markers and notebooks invoice for branch office,Office Supplies
+Conference room supplies expense bill processed in monthly billing cycle,Office Supplies
+Bulk stationery procurement invoice under annual contract,Office Supplies
+Bulk stationery procurement invoice for urgent requirement,Office Supplies
+Printer paper purchase for office operations under annual contract,Office Supplies
+Ink cartridge replacement invoice for corporate account,Office Supplies
+Whiteboard markers and notebooks invoice against purchase order,Office Supplies
+Desk chair and office table payment processed in monthly billing cycle,Office Supplies
+Ink cartridge replacement invoice against purchase order,Office Supplies
+Office stationery bill for monthly supplies under annual contract,Office Supplies
+Ink cartridge replacement invoice for operational expenses,Office Supplies
+Corporate office equipment purchase for corporate account,Office Supplies
+Desk chair and office table payment for Q3 operations,Office Supplies
+Ink cartridge replacement invoice for urgent requirement,Office Supplies
+Approved office pantry supplies purchase receipt,Office Supplies
+Office pantry supplies purchase receipt for corporate account,Office Supplies
+Whiteboard markers and notebooks invoice for Q1 operations,Office Supplies
+Corporate office equipment purchase with GST included,Office Supplies
+Ink cartridge replacement invoice for branch office,Office Supplies
+Approved corporate office equipment purchase,Office Supplies
+Bulk stationery procurement invoice for Q2 operations,Office Supplies
+Conference room supplies expense bill with GST included,Office Supplies
+Office pantry supplies purchase receipt for branch office,Office Supplies
+Conference room supplies expense bill for Q4 operations,Office Supplies
+CRM software license purchase under annual contract,Cloud/Software
+Cloud storage billing for enterprise backup for urgent requirement,Cloud/Software
+Project management tool subscription invoice for urgent requirement,Cloud/Software
+Project management tool subscription invoice against purchase order,Cloud/Software
+Database hosting charges for production server processed in monthly billing cycle,Cloud/Software
+Google Workspace annual renewal invoice for corporate account,Cloud/Software
+Cybersecurity software renewal payment with GST included,Cloud/Software
+Microsoft 365 subscription payment for corporate account,Cloud/Software
+SaaS platform subscription charges for Q4 operations,Cloud/Software
+Microsoft 365 subscription payment processed in monthly billing cycle,Cloud/Software
+Cloud storage billing for enterprise backup for operational expenses,Cloud/Software
+CRM software license purchase for corporate account,Cloud/Software
+Microsoft 365 subscription payment for branch office,Cloud/Software
+Project management tool subscription invoice for corporate account,Cloud/Software
+Cybersecurity software renewal payment for urgent requirement,Cloud/Software
+Microsoft 365 subscription payment for Q3 operations,Cloud/Software
+CRM software license purchase with GST included,Cloud/Software
+Virtual machine usage billing statement against purchase order,Cloud/Software
+Cybersecurity software renewal payment under annual contract,Cloud/Software
+AWS monthly cloud hosting charges for Q3 operations,Cloud/Software
+Cybersecurity software renewal payment for corporate account,Cloud/Software
+Microsoft 365 subscription payment for urgent requirement,Cloud/Software
+Database hosting charges for production server under annual contract,Cloud/Software
+Google Workspace annual renewal invoice with GST included,Cloud/Software
+SaaS platform subscription charges processed in monthly billing cycle,Cloud/Software
+SaaS platform subscription charges for operational expenses,Cloud/Software
+Microsoft 365 subscription payment under annual contract,Cloud/Software
+Approved microsoft 365 subscription payment,Cloud/Software
+AWS monthly cloud hosting charges for operational expenses,Cloud/Software
+Microsoft 365 subscription payment with GST included,Cloud/Software
+Google Workspace annual renewal invoice for Q1 operations,Cloud/Software
+AWS monthly cloud hosting charges for corporate account,Cloud/Software
+Microsoft 365 subscription payment for operational expenses,Cloud/Software
+Cloud storage billing for enterprise backup processed in monthly billing cycle,Cloud/Software
+Cloud storage billing for enterprise backup for corporate account,Cloud/Software
+SaaS platform subscription charges with GST included,Cloud/Software
+SaaS platform subscription charges for corporate account,Cloud/Software
+Database hosting charges for production server for urgent requirement,Cloud/Software
+Database hosting charges for production server for corporate account,Cloud/Software
+Cloud storage billing for enterprise backup against purchase order,Cloud/Software
+Project management tool subscription invoice with GST included,Cloud/Software
+AWS monthly cloud hosting charges for Q1 operations,Cloud/Software
+AWS monthly cloud hosting charges under annual contract,Cloud/Software
+Approved aws monthly cloud hosting charges,Cloud/Software
+CRM software license purchase for operational expenses,Cloud/Software
+Google Workspace annual renewal invoice under annual contract,Cloud/Software
+Approved project management tool subscription invoice,Cloud/Software
+Cybersecurity software renewal payment against purchase order,Cloud/Software
+Cloud storage billing for enterprise backup for branch office,Cloud/Software
+Project management tool subscription invoice under annual contract,Cloud/Software
+Water supply payment for warehouse for corporate account,Utilities
+Monthly utility payment for business operations against purchase order,Utilities
+Water supply payment for warehouse for urgent requirement,Utilities
+Electricity bill for office premises under annual contract,Utilities
+Telephone service bill for support team against purchase order,Utilities
+Commercial electricity payment receipt for branch office,Utilities
+Gas connection charges for cafeteria against purchase order,Utilities
+Gas connection charges for cafeteria under annual contract,Utilities
+Approved water supply payment for warehouse,Utilities
+Commercial electricity payment receipt for urgent requirement,Utilities
+Power backup generator fuel charges for Q3 operations,Utilities
+Approved wifi router subscription invoice,Utilities
+WiFi router subscription invoice for operational expenses,Utilities
+Telephone service bill for support team under annual contract,Utilities
+Monthly utility payment for business operations for branch office,Utilities
+Electricity bill for office premises processed in monthly billing cycle,Utilities
+Water supply payment for warehouse for Q3 operations,Utilities
+Gas connection charges for cafeteria with GST included,Utilities
+Approved electricity bill for office premises,Utilities
+Electricity bill for office premises for urgent requirement,Utilities
+WiFi router subscription invoice against purchase order,Utilities
+Approved power backup generator fuel charges,Utilities
+Approved office maintenance electricity invoice,Utilities
+Gas connection charges for cafeteria for urgent requirement,Utilities
+Power backup generator fuel charges for Q2 operations,Utilities
+Telephone service bill for support team processed in monthly billing cycle,Utilities
+Water supply payment for warehouse with GST included,Utilities
+Gas connection charges for cafeteria processed in monthly billing cycle,Utilities
+Power backup generator fuel charges processed in monthly billing cycle,Utilities
+Monthly utility payment for business operations for Q3 operations,Utilities
+Water supply payment for warehouse processed in monthly billing cycle,Utilities
+Monthly utility payment for business operations for operational expenses,Utilities
+Commercial electricity payment receipt for Q3 operations,Utilities
+Office maintenance electricity invoice with GST included,Utilities
+Approved internet broadband charges for corporate office,Utilities
+Commercial electricity payment receipt processed in monthly billing cycle,Utilities
+Commercial electricity payment receipt for operational expenses,Utilities
+Gas connection charges for cafeteria for branch office,Utilities
+Power backup generator fuel charges for urgent requirement,Utilities
+Office maintenance electricity invoice for urgent requirement,Utilities
+WiFi router subscription invoice for corporate account,Utilities
+Gas connection charges for cafeteria for Q4 operations,Utilities
+Telephone service bill for support team with GST included,Utilities
+WiFi router subscription invoice processed in monthly billing cycle,Utilities
+Water supply payment for warehouse against purchase order,Utilities
+Water supply payment for warehouse under annual contract,Utilities
+Internet broadband charges for corporate office against purchase order,Utilities
+Commercial electricity payment receipt under annual contract,Utilities
+Internet broadband charges for corporate office processed in monthly billing cycle,Utilities
+Internet broadband charges for corporate office for branch office,Utilities
+Approved airline ticket purchase for official tour,Travel
+Train ticket booking for employee travel processed in monthly billing cycle,Travel
+Hotel accommodation charges for conference for Q3 operations,Travel
+Flight booking invoice for business trip for urgent requirement,Travel
+Taxi payment receipt for client meeting against purchase order,Travel
+Accommodation and food charges during travel for operational expenses,Travel
+Accommodation and food charges during travel processed in monthly billing cycle,Travel
+Accommodation and food charges during travel for urgent requirement,Travel
+Taxi payment receipt for client meeting for corporate account,Travel
+Hotel accommodation charges for conference under annual contract,Travel
+Airline ticket purchase for official tour for branch office,Travel
+Business travel reimbursement statement against purchase order,Travel
+Train ticket booking for employee travel for urgent requirement,Travel
+Train ticket booking for employee travel for branch office,Travel
+Train ticket booking for employee travel with GST included,Travel
+Approved hotel accommodation charges for conference,Travel
+Flight booking invoice for business trip for operational expenses,Travel
+Flight booking invoice for business trip for Q3 operations,Travel
+Approved cab fare receipt for airport transfer,Travel
+Approved business travel reimbursement statement,Travel
+Business travel reimbursement statement for urgent requirement,Travel
+Corporate travel agency invoice for branch office,Travel
+Cab fare receipt for airport transfer for urgent requirement,Travel
+Hotel accommodation charges for conference for operational expenses,Travel
+Business travel reimbursement statement for branch office,Travel
+Accommodation and food charges during travel for branch office,Travel
+Hotel accommodation charges for conference against purchase order,Travel
+Airline ticket purchase for official tour processed in monthly billing cycle,Travel
+Business travel reimbursement statement for operational expenses,Travel
+Cab fare receipt for airport transfer processed in monthly billing cycle,Travel
+Train ticket booking for employee travel for Q4 operations,Travel
+Travel expense bill for onsite visit for branch office,Travel
+Hotel accommodation charges for conference for branch office,Travel
+Cab fare receipt for airport transfer against purchase order,Travel
+Flight booking invoice for business trip for corporate account,Travel
+Train ticket booking for employee travel under annual contract,Travel
+Flight booking invoice for business trip with GST included,Travel
+Travel expense bill for onsite visit for urgent requirement,Travel
+Airline ticket purchase for official tour for Q2 operations,Travel
+Travel expense bill for onsite visit against purchase order,Travel
+Approved corporate travel agency invoice,Travel
+Corporate travel agency invoice with GST included,Travel
+Train ticket booking for employee travel for corporate account,Travel
+Accommodation and food charges during travel under annual contract,Travel
+Flight booking invoice for business trip for branch office,Travel
+Taxi payment receipt for client meeting for operational expenses,Travel
+Airline ticket purchase for official tour for corporate account,Travel
+Approved train ticket booking for employee travel,Travel
+Approved travel expense bill for onsite visit,Travel
+Business travel reimbursement statement for corporate account,Travel
+Raw material purchase invoice for manufacturing under annual contract,Inventory
+Inventory procurement charges for retail store for corporate account,Inventory
+Purchase invoice for finished goods for operational expenses,Inventory
+Warehouse inventory adjustment bill under annual contract,Inventory
+Warehouse stock replenishment bill against purchase order,Inventory
+Supply chain inventory management expense with GST included,Inventory
+Supply chain inventory management expense under annual contract,Inventory
+Inventory restocking charges for operations for operational expenses,Inventory
+Warehouse stock replenishment bill for branch office,Inventory
+Approved warehouse stock replenishment bill,Inventory
+Warehouse inventory adjustment bill with GST included,Inventory
+Inventory restocking charges for operations for branch office,Inventory
+Purchase invoice for finished goods with GST included,Inventory
+Supply chain inventory management expense for operational expenses,Inventory
+Inventory procurement charges for retail store processed in monthly billing cycle,Inventory
+Inventory procurement charges for retail store under annual contract,Inventory
+Approved stock transfer receipt between warehouses,Inventory
+Packaging material purchase bill for urgent requirement,Inventory
+Warehouse stock replenishment bill for Q4 operations,Inventory
+Warehouse inventory adjustment bill for branch office,Inventory
+Purchase invoice for finished goods under annual contract,Inventory
+Supply chain inventory management expense for branch office,Inventory
+Stock transfer receipt between warehouses for branch office,Inventory
+Supply chain inventory management expense for urgent requirement,Inventory
+Purchase invoice for finished goods for branch office,Inventory
+Inventory restocking charges for operations against purchase order,Inventory
+Supply chain inventory management expense processed in monthly billing cycle,Inventory
+Packaging material purchase bill for operational expenses,Inventory
+Warehouse inventory adjustment bill for corporate account,Inventory
+Warehouse stock replenishment bill with GST included,Inventory
+Bulk product purchase order invoice for branch office,Inventory
+Packaging material purchase bill for Q2 operations,Inventory
+Raw material purchase invoice for manufacturing processed in monthly billing cycle,Inventory
+Supply chain inventory management expense against purchase order,Inventory
+Warehouse stock replenishment bill for Q3 operations,Inventory
+Packaging material purchase bill under annual contract,Inventory
+Inventory procurement charges for retail store for branch office,Inventory
+Warehouse stock replenishment bill for operational expenses,Inventory
+Inventory procurement charges for retail store with GST included,Inventory
+Supply chain inventory management expense for Q4 operations,Inventory
+Stock transfer receipt between warehouses under annual contract,Inventory
+Inventory restocking charges for operations for Q3 operations,Inventory
+Packaging material purchase bill with GST included,Inventory
+Stock transfer receipt between warehouses processed in monthly billing cycle,Inventory
+Warehouse inventory adjustment bill processed in monthly billing cycle,Inventory
+Inventory procurement charges for retail store for Q4 operations,Inventory
+Warehouse inventory adjustment bill against purchase order,Inventory
+Warehouse stock replenishment bill under annual contract,Inventory
+Inventory restocking charges for operations with GST included,Inventory
+Bulk product purchase order invoice for operational expenses,Inventory

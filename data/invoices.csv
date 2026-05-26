@@ -1,0 +1,67 @@
+text,category
+Blue Dart courier charges for warehouse delivery,Logistics
+DHL shipment charges for customer delivery,Logistics
+FedEx freight invoice for stock transfer,Logistics
+Local transport bill for goods movement,Logistics
+Courier pickup and delivery charges,Logistics
+Truck rental for warehouse dispatch,Logistics
+Shipping fee for ecommerce orders,Logistics
+Parcel delivery service invoice,Logistics
+Warehouse loading unloading and freight charges,Logistics
+Road cargo transport invoice for inventory transfer,Logistics
+Express courier bill for document shipment,Logistics
+Third party logistics handling fee,Logistics
+Office Depot purchase of printer paper,Office Supplies
+Staples bill for pens notebooks and folders,Office Supplies
+Printer cartridge and stationery invoice,Office Supplies
+Desk organizer and file cabinet supplies,Office Supplies
+Monthly office paper and toner purchase,Office Supplies
+Whiteboard markers and sticky notes,Office Supplies
+Company stationery purchase bill,Office Supplies
+Office chair mats and folders invoice,Office Supplies
+Notebooks staplers binders and envelopes,Office Supplies
+Photocopy paper and office stationery bill,Office Supplies
+Ink toner pens and desk supplies,Office Supplies
+Office pantry labels files and markers,Office Supplies
+AWS monthly cloud hosting bill,Cloud/Software
+Azure virtual machine and storage invoice,Cloud/Software
+Google Workspace subscription renewal,Cloud/Software
+Slack annual software license,Cloud/Software
+GitHub enterprise seats invoice,Cloud/Software
+Zoom monthly video conferencing subscription,Cloud/Software
+Cloudflare CDN and security billing,Cloud/Software
+SaaS CRM platform subscription,Cloud/Software
+Microsoft 365 software subscription invoice,Cloud/Software
+Dropbox cloud storage monthly plan,Cloud/Software
+Jira project management software license,Cloud/Software
+Server hosting and database backup bill,Cloud/Software
+Electricity bill for corporate office,Utilities
+Water supply charges for office premises,Utilities
+Internet broadband monthly utility bill,Utilities
+Gas connection charges for cafeteria,Utilities
+Office telephone and landline bill,Utilities
+Power backup diesel generator utility expense,Utilities
+Monthly mobile phone connection bill,Utilities
+Commercial building maintenance utility charges,Utilities
+Sewage and municipal service charges,Utilities
+Office power consumption invoice,Utilities
+Employee flight ticket to Mumbai,Travel
+Hotel stay for sales conference,Travel
+Taxi fare for client meeting,Travel
+Train tickets for regional business trip,Travel
+Meal reimbursement during business travel,Travel
+Airport parking and cab charges,Travel
+Business visa processing and travel insurance,Travel
+Car rental for outstation client visit,Travel
+Airline baggage charges for work trip,Travel
+Accommodation booking for employee travel,Travel
+Raw material purchase for production,Inventory
+Bulk stock replenishment invoice,Inventory
+Warehouse inventory procurement bill,Inventory
+Packaging material bought for stock,Inventory
+Purchased goods for resale inventory,Inventory
+Supplier invoice for finished goods,Inventory
+Components purchased for manufacturing stock,Inventory
+Inventory restocking from wholesale supplier,Inventory
+Product SKUs purchased for warehouse stock,Inventory
+Raw ingredients and materials procurement,Inventory
