@@ -67,6 +67,12 @@ Response:
 }
 ```
 
+Possible error responses:
+
+- `422` for invalid input, such as missing, blank, or too-long `text`
+- `503` when the trained model is unavailable
+- `500` when an unexpected prediction error occurs
+
 Example using curl:
 
 ```bash

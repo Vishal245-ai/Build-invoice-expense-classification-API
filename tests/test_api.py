@@ -1,6 +1,8 @@
 from fastapi.testclient import TestClient
 
+import app.main as main
 from app.main import app
+from app.model import ModelLoadError, PredictionError
 from app.model import MODEL_PATH
 from train import train
 
@@ -40,3 +42,55 @@ def test_predict_logistics():
 
     assert response.status_code == 200
     assert response.json()["category"] == "Logistics"
+
+
+def test_predict_rejects_blank_text():
+    ensure_model_exists()
+    with TestClient(app) as client:
+        response = client.post("/predict", json={"text": "   "})
+
+    assert response.status_code == 422
+
+
+def test_predict_rejects_missing_text():
+    ensure_model_exists()
+    with TestClient(app) as client:
+        response = client.post("/predict", json={})
+
+    assert response.status_code == 422
+
+
+def test_predict_rejects_too_long_text():
+    ensure_model_exists()
+    with TestClient(app) as client:
+        response = client.post("/predict", json={"text": "x" * 5001})
+
+    assert response.status_code == 422
+
+
+def test_predict_returns_503_when_model_unavailable(monkeypatch):
+    ensure_model_exists()
+
+    def raise_model_load_error(text):
+        raise ModelLoadError("model unavailable")
+
+    monkeypatch.setattr(main.classifier, "predict", raise_model_load_error)
+    with TestClient(app) as client:
+        response = client.post("/predict", json={"text": "AWS monthly cloud hosting bill"})
+
+    assert response.status_code == 503
+    assert response.json() == {"detail": "model unavailable"}
+
+
+def test_predict_returns_500_when_prediction_fails(monkeypatch):
+    ensure_model_exists()
+
+    def raise_prediction_error(text):
+        raise PredictionError("prediction failed")
+
+    monkeypatch.setattr(main.classifier, "predict", raise_prediction_error)
+    with TestClient(app) as client:
+        response = client.post("/predict", json={"text": "AWS monthly cloud hosting bill"})
+
+    assert response.status_code == 500
+    assert response.json() == {"detail": "Prediction failed."}
